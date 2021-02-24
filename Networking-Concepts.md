@@ -2,6 +2,7 @@
 *These concepts apply to both client and server*
 ## Sending and receiving data
 The whole system is based on sending packets between the client and server (obviously...). The packets are sent using static methods - the **Sender Methods**. Each of them creates a **Packet**, defines it's type (the list of them is in the `Client/Server Packets` enum) and writes data to it. Then it sends the packet using UDP or TCP. When the packet arrives, the correct handling method is called. The method is selected based on the **Handle Registry**, which specifies a dictionary of **Packet** types and **Packet Handlers** (delegates). The handlers are defined in the`Client/Server Handle` class.
+<img src="https://github.com/FlyLamb/LambWorks-Unity/blob/master/Packet%20workflow.png?raw=true"/>
 
 ## Packets
 All the data we have to send needs to be split into smaller chunks - packets, and that's what the Packet class is for. It was mostly written by Tom Weiland. It is there to encode the data into a `byte[]` and as a handy way to decode it back. The `SendTCPData` and `SendUDPData` both take a Packet as an argument.
