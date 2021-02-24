@@ -3,7 +3,7 @@
 This solution is basically separated into two independent solutions, which can be used in the same, or in two projects. It is based on Tom Weiland's network tutorial, but expands on the features and improves some of the handling stuff. Please keep in mind that this is not a closed library, it is more like a frame, a base for the project, so the files are meant to be modified.
 
 ## Setup
-To setup, download the [LambWorks package from the release section](). Now you have to choose your workflow.
+To setup, download the [LambWorks package from the release section](https://github.com/FlyLamb/LambWorks-Unity/releases). Now you have to choose your workflow.
 System|Pros|Cons|
 |--|--|--|
 |Uniproject|One, single executable for the game| Hard to work with, requires constantly building the project to test stuff, hard to debug, possibly inefficient|
