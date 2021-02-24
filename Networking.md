@@ -16,8 +16,4 @@ Create a Unity project with the setup you like. Then import the package. Select 
 Create two Unity projects in separate directories (you can create a 'master' folder, and then have separate client and serverfolders inside). Import the package and select the Networking pack. Then expand the folders and uncheck 'Server' for client import and `Client` for server import. Make sure that the `Both` component is in both client and server projects. Now it's time to adjust the build settings. For the server project, set the Server Build checkbox to true.
 
 ## Usage
-An example is provided in this repo, which shows you how both of them work. Check out the following pages for more info:
-+ [Concepts]()
-+ [Adding an Entity]()
-+ [Adding a Packet]()
-+ [Entity data sending]()
+An example is provided in this repo, which shows you how both of them work. Check out the [Concepts](Concepts) page for more info.
